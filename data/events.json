@@ -15,7 +15,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "9a4903f927bd3b005d1b",
-    "fetched_at": "2026-11-28T06:26:21"
+    "fetched_at": "2026-11-29T05:45:42"
   },
   {
     "stock_code": "300502",
@@ -33,7 +33,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "391321861c57f1965163",
-    "fetched_at": "2026-11-28T06:26:21"
+    "fetched_at": "2026-11-29T05:45:42"
   },
   {
     "stock_code": "300502",
@@ -51,7 +51,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "656aa6f57d2918c98d78",
-    "fetched_at": "2026-11-28T06:26:21"
+    "fetched_at": "2026-11-29T05:45:42"
   },
   {
     "stock_code": "300502",
@@ -69,7 +69,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "ff3530540bb7c49a4cbe",
-    "fetched_at": "2026-11-28T06:26:21"
+    "fetched_at": "2026-11-29T05:45:42"
   },
   {
     "stock_code": "300502",
@@ -87,7 +87,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "bb9d0e65a1266dd8472e",
-    "fetched_at": "2026-11-28T06:26:21"
+    "fetched_at": "2026-11-29T05:45:42"
   },
   {
     "stock_code": "300394",
@@ -105,7 +105,7 @@
     "industry": "光器件",
     "priority": "high",
     "event_id": "8661fc381945843d476e",
-    "fetched_at": "2026-11-28T06:26:22"
+    "fetched_at": "2026-11-29T05:45:44"
   },
   {
     "stock_code": "300308",
@@ -123,7 +123,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "3cc7760dbe210ef8c64f",
-    "fetched_at": "2026-11-28T06:26:23"
+    "fetched_at": "2026-11-29T05:45:45"
   },
   {
     "stock_code": "300502",
@@ -159,7 +159,7 @@
     "industry": "光器件",
     "priority": "high",
     "event_id": "47d18d388595f6453831",
-    "fetched_at": "2026-11-28T06:26:22"
+    "fetched_at": "2026-11-29T05:45:44"
   },
   {
     "stock_code": "300502",
@@ -195,7 +195,7 @@
     "industry": "光器件",
     "priority": "high",
     "event_id": "b2c6e1dae52e340cd1fc",
-    "fetched_at": "2026-11-28T06:26:22"
+    "fetched_at": "2026-11-29T05:45:44"
   },
   {
     "stock_code": "300308",
@@ -213,7 +213,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "ac80adfaf12758b4e61e",
-    "fetched_at": "2026-11-28T06:26:23"
+    "fetched_at": "2026-11-29T05:45:45"
   },
   {
     "stock_code": "300502",
@@ -11590,41 +11590,5 @@
     "priority": "high",
     "event_id": "9910f56fee7b5b181e27",
     "fetched_at": "2026-09-02T03:02:26"
-  },
-  {
-    "stock_code": "300394",
-    "company_name": "天孚通信",
-    "event_time": "2026-08-31T00:00:00",
-    "source_type": "公司公告",
-    "title": "天孚通信:2026年第二次临时股东会决议公告",
-    "url": "https://data.eastmoney.com/notices/detail/300394/AN202608311828824593.html",
-    "content": "股东大会决议公告",
-    "event_type": "一般动态",
-    "importance_score": 54,
-    "importance_level": "一般",
-    "sentiment": "中性",
-    "impact": "当前未识别出明确财务影响，建议快速浏览原文",
-    "industry": "光器件",
-    "priority": "high",
-    "event_id": "aa6610732679e08a221a",
-    "fetched_at": "2026-09-03T03:03:36"
-  },
-  {
-    "stock_code": "300394",
-    "company_name": "天孚通信",
-    "event_time": "2026-08-31T00:00:00",
-    "source_type": "公司公告",
-    "title": "天孚通信:江苏世纪同仁律师事务所关于公司2026年第二次临时股东会的法律意见书",
-    "url": "https://data.eastmoney.com/notices/detail/300394/AN202608311828824592.html",
-    "content": "法律意见书",
-    "event_type": "一般动态",
-    "importance_score": 54,
-    "importance_level": "一般",
-    "sentiment": "中性",
-    "impact": "当前未识别出明确财务影响，建议快速浏览原文",
-    "industry": "光器件",
-    "priority": "high",
-    "event_id": "a98abeec05a4ef6c6225",
-    "fetched_at": "2026-09-03T03:03:36"
   }
 ]
