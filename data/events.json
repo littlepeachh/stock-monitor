@@ -1,5 +1,77 @@
 [
   {
+    "stock_code": "300502",
+    "company_name": "新易盛",
+    "event_time": "2026-12-04T17:14:00",
+    "source_type": "新闻-证券时报网",
+    "title": "12月4日24只股盘后交易额超500万元",
+    "url": "http://finance.eastmoney.com/a/202612043947740529.html",
+    "content": "常山北明 24.19 8.18 91.45 2212.18 300308 中际旭创 440.00 -9.12 4.86 2138.40 300480 光力科技 26.15 -4.39 70.43 1841.74 002261 拓维信息 32.36 4.79 54.17 1752.94 300502",
+    "event_type": "一般动态",
+    "importance_score": 45,
+    "importance_level": "低",
+    "sentiment": "中性",
+    "impact": "当前未识别出明确财务影响，建议快速浏览原文",
+    "industry": "光模块",
+    "priority": "high",
+    "event_id": "f99278c70bb73e8231fc",
+    "fetched_at": "2026-12-04T13:03:14"
+  },
+  {
+    "stock_code": "300394",
+    "company_name": "天孚通信",
+    "event_time": "2026-12-04T17:14:00",
+    "source_type": "新闻-证券时报网",
+    "title": "12月4日24只股盘后交易额超500万元",
+    "url": "http://finance.eastmoney.com/a/202612043947740529.html",
+    "content": "兆易创新 231.89 -3.75 3.78 876.54 600183 生益科技 70.41 -8.20 12.24 861.82 002242 九阳股份 35.60 -3.76 23.44 834.34 688825 长鑫科技 39.30 0.51 20.94 822.90 300394",
+    "event_type": "一般动态",
+    "importance_score": 45,
+    "importance_level": "低",
+    "sentiment": "中性",
+    "impact": "当前未识别出明确财务影响，建议快速浏览原文",
+    "industry": "光器件",
+    "priority": "high",
+    "event_id": "4e1667e5efdfd0bb0e04",
+    "fetched_at": "2026-12-04T13:03:15"
+  },
+  {
+    "stock_code": "300308",
+    "company_name": "中际旭创",
+    "event_time": "2026-12-04T17:14:00",
+    "source_type": "新闻-证券时报网",
+    "title": "12月4日24只股盘后交易额超500万元",
+    "url": "http://finance.eastmoney.com/a/202612043947740529.html",
+    "content": "数据宝） 12月4日盘后交易额排名 代码 简称 收盘价 （元） 涨跌幅 （%） 盘后成交量 （万股） 盘后交易额 （万元） 300750 宁德时代 205.02 -3.13 17.11 3507.89 000158 常山北明 24.19 8.18 91.45 2212.18 300308",
+    "event_type": "一般动态",
+    "importance_score": 45,
+    "importance_level": "低",
+    "sentiment": "中性",
+    "impact": "当前未识别出明确财务影响，建议快速浏览原文",
+    "industry": "光模块",
+    "priority": "high",
+    "event_id": "f1aa0e165723ef0fb91b",
+    "fetched_at": "2026-12-04T13:03:16"
+  },
+  {
+    "stock_code": "300394",
+    "company_name": "天孚通信",
+    "event_time": "2026-12-04T09:56:53",
+    "source_type": "新闻-深圳商报·读创",
+    "title": "纳入仅约九个月，天孚通信被剔除富时中国A50指数，股价较年内高位已腰斩",
+    "url": "http://finance.eastmoney.com/a/202612043947477269.html",
+    "content": "近日，富时罗素公布富时中国指数系列季度审核结果，天孚通信（证券代码：300394）被调出富时中国A50指数，相关调整将于12月18日收盘后生效。 值得注意的是，天孚通信与A50指数的“结缘”时间并不长。",
+    "event_type": "一般动态",
+    "importance_score": 45,
+    "importance_level": "低",
+    "sentiment": "中性",
+    "impact": "当前未识别出明确财务影响，建议快速浏览原文",
+    "industry": "光器件",
+    "priority": "high",
+    "event_id": "4a16cacc85122d10a4b6",
+    "fetched_at": "2026-12-04T13:03:15"
+  },
+  {
     "stock_code": "300394",
     "company_name": "天孚通信",
     "event_time": "2026-12-03T19:40:25",
@@ -15,7 +87,7 @@
     "industry": "光器件",
     "priority": "high",
     "event_id": "eb49b10e62139944f139",
-    "fetched_at": "2026-12-03T23:54:11"
+    "fetched_at": "2026-12-04T13:03:15"
   },
   {
     "stock_code": "300502",
@@ -51,7 +123,7 @@
     "industry": "光器件",
     "priority": "high",
     "event_id": "3ba5ff8322a3528c01e0",
-    "fetched_at": "2026-12-03T23:54:11"
+    "fetched_at": "2026-12-04T13:03:15"
   },
   {
     "stock_code": "300394",
@@ -87,7 +159,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "5e9228e427b4fab582e6",
-    "fetched_at": "2026-12-03T23:54:10"
+    "fetched_at": "2026-12-04T13:03:14"
   },
   {
     "stock_code": "300502",
@@ -141,7 +213,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "0d854ede990fe6f38406",
-    "fetched_at": "2026-12-03T23:54:10"
+    "fetched_at": "2026-12-04T13:03:14"
   },
   {
     "stock_code": "300502",
@@ -159,7 +231,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "c303f6e004c9fb7596df",
-    "fetched_at": "2026-12-03T23:54:10"
+    "fetched_at": "2026-12-04T13:03:14"
   },
   {
     "stock_code": "300394",
@@ -195,7 +267,7 @@
     "industry": "光器件",
     "priority": "high",
     "event_id": "1110f1cf66b2db2070e5",
-    "fetched_at": "2026-12-03T23:54:11"
+    "fetched_at": "2026-12-04T13:03:15"
   },
   {
     "stock_code": "300502",
