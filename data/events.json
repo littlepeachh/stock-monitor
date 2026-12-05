@@ -2,6 +2,42 @@
   {
     "stock_code": "300502",
     "company_name": "新易盛",
+    "event_time": "2026-12-05T08:52:44",
+    "source_type": "新闻-证券时报网",
+    "title": "新易盛回购金额超8亿元 订单需求与产能建设保持积极态势",
+    "url": "http://finance.eastmoney.com/a/202612053948370680.html",
+    "content": "近日，新易盛300502披露回购股份进展公告。截至11月30日，公司已通过集中竞价交易累计回购427.83万股，占总股本的0.3067%，成交金额约8.1亿元（不含交易费用），已超过8亿元至10亿元回购方案的下限。",
+    "event_type": "重大合同/订单",
+    "importance_score": 83,
+    "importance_level": "重大",
+    "sentiment": "偏正面",
+    "impact": "可能影响未来收入确认和订单能见度",
+    "industry": "光模块",
+    "priority": "high",
+    "event_id": "5ffaa579b237d4bdd2a0",
+    "fetched_at": "2026-12-05T06:10:41"
+  },
+  {
+    "stock_code": "300308",
+    "company_name": "中际旭创",
+    "event_time": "2026-12-04T22:18:00",
+    "source_type": "新闻-证券时报网",
+    "title": "7只个股大宗交易超5000万元",
+    "url": "http://finance.eastmoney.com/a/202612043948058428.html",
+    "content": "4.21 147.33 34.74 5118.24 3 147.33 0.00 600094 大名城 -0.59 5.02 1000.00 5020.00 1 5.02 0.00 601328 交通银行 0.67 8.96 450.00 3991.50 1 8.87 -1.00 300308",
+    "event_type": "一般动态",
+    "importance_score": 45,
+    "importance_level": "低",
+    "sentiment": "中性",
+    "impact": "当前未识别出明确财务影响，建议快速浏览原文",
+    "industry": "光模块",
+    "priority": "high",
+    "event_id": "c425aa17b66f892f439d",
+    "fetched_at": "2026-12-05T06:10:43"
+  },
+  {
+    "stock_code": "300502",
+    "company_name": "新易盛",
     "event_time": "2026-12-04T17:14:00",
     "source_type": "新闻-证券时报网",
     "title": "12月4日24只股盘后交易额超500万元",
@@ -33,7 +69,7 @@
     "industry": "光器件",
     "priority": "high",
     "event_id": "4e1667e5efdfd0bb0e04",
-    "fetched_at": "2026-12-04T13:03:15"
+    "fetched_at": "2026-12-05T06:10:42"
   },
   {
     "stock_code": "300308",
@@ -69,7 +105,7 @@
     "industry": "光器件",
     "priority": "high",
     "event_id": "4a16cacc85122d10a4b6",
-    "fetched_at": "2026-12-04T13:03:15"
+    "fetched_at": "2026-12-05T06:10:42"
   },
   {
     "stock_code": "300394",
@@ -87,7 +123,7 @@
     "industry": "光器件",
     "priority": "high",
     "event_id": "eb49b10e62139944f139",
-    "fetched_at": "2026-12-04T13:03:15"
+    "fetched_at": "2026-12-05T06:10:42"
   },
   {
     "stock_code": "300502",
@@ -123,7 +159,7 @@
     "industry": "光器件",
     "priority": "high",
     "event_id": "3ba5ff8322a3528c01e0",
-    "fetched_at": "2026-12-04T13:03:15"
+    "fetched_at": "2026-12-05T06:10:42"
   },
   {
     "stock_code": "300394",
@@ -159,7 +195,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "5e9228e427b4fab582e6",
-    "fetched_at": "2026-12-04T13:03:14"
+    "fetched_at": "2026-12-05T06:10:41"
   },
   {
     "stock_code": "300502",
@@ -213,7 +249,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "0d854ede990fe6f38406",
-    "fetched_at": "2026-12-04T13:03:14"
+    "fetched_at": "2026-12-05T06:10:41"
   },
   {
     "stock_code": "300502",
@@ -231,7 +267,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "c303f6e004c9fb7596df",
-    "fetched_at": "2026-12-04T13:03:14"
+    "fetched_at": "2026-12-05T06:10:41"
   },
   {
     "stock_code": "300394",
