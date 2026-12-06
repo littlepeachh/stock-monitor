@@ -15,7 +15,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "5ffaa579b237d4bdd2a0",
-    "fetched_at": "2026-12-05T06:10:41"
+    "fetched_at": "2026-12-06T05:56:57"
   },
   {
     "stock_code": "300308",
@@ -33,7 +33,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "c425aa17b66f892f439d",
-    "fetched_at": "2026-12-05T06:10:43"
+    "fetched_at": "2026-12-06T05:56:58"
   },
   {
     "stock_code": "300502",
@@ -69,7 +69,7 @@
     "industry": "光器件",
     "priority": "high",
     "event_id": "4e1667e5efdfd0bb0e04",
-    "fetched_at": "2026-12-05T06:10:42"
+    "fetched_at": "2026-12-06T05:56:57"
   },
   {
     "stock_code": "300308",
@@ -105,7 +105,7 @@
     "industry": "光器件",
     "priority": "high",
     "event_id": "4a16cacc85122d10a4b6",
-    "fetched_at": "2026-12-05T06:10:42"
+    "fetched_at": "2026-12-06T05:56:57"
   },
   {
     "stock_code": "300394",
@@ -123,7 +123,7 @@
     "industry": "光器件",
     "priority": "high",
     "event_id": "eb49b10e62139944f139",
-    "fetched_at": "2026-12-05T06:10:42"
+    "fetched_at": "2026-12-06T05:56:57"
   },
   {
     "stock_code": "300502",
@@ -159,7 +159,7 @@
     "industry": "光器件",
     "priority": "high",
     "event_id": "3ba5ff8322a3528c01e0",
-    "fetched_at": "2026-12-05T06:10:42"
+    "fetched_at": "2026-12-06T05:56:57"
   },
   {
     "stock_code": "300394",
@@ -10852,149 +10852,5 @@
     "priority": "high",
     "event_id": "8c8a34c3cf816ec52ab3",
     "fetched_at": "2026-09-09T03:15:11"
-  },
-  {
-    "stock_code": "300502",
-    "company_name": "新易盛",
-    "event_time": "2026-09-07T00:00:00",
-    "source_type": "公司公告",
-    "title": "新易盛:第五届董事会第十七次会议决议公告",
-    "url": "https://data.eastmoney.com/notices/detail/300502/AN202609071829104262.html",
-    "content": "董事会决议公告",
-    "event_type": "管理层与治理",
-    "importance_score": 74,
-    "importance_level": "重大",
-    "sentiment": "中性",
-    "impact": "可能影响公司治理和战略执行稳定性",
-    "industry": "光模块",
-    "priority": "high",
-    "event_id": "a3df0e8f2b228284fa4e",
-    "fetched_at": "2026-09-10T03:14:49"
-  },
-  {
-    "stock_code": "300502",
-    "company_name": "新易盛",
-    "event_time": "2026-09-07T00:00:00",
-    "source_type": "公司公告",
-    "title": "新易盛:董事会薪酬与考核委员会关于公司2026年限制性股票激励计划调整及首次授予相关事项的核查意见",
-    "url": "https://data.eastmoney.com/notices/detail/300502/AN202609071829104260.html",
-    "content": "专项说明/独立意见",
-    "event_type": "管理层与治理",
-    "importance_score": 74,
-    "importance_level": "重大",
-    "sentiment": "中性",
-    "impact": "可能影响公司治理和战略执行稳定性",
-    "industry": "光模块",
-    "priority": "high",
-    "event_id": "cc37a94431ee90c1aa10",
-    "fetched_at": "2026-09-10T03:14:49"
-  },
-  {
-    "stock_code": "300502",
-    "company_name": "新易盛",
-    "event_time": "2026-09-07T00:00:00",
-    "source_type": "公司公告",
-    "title": "新易盛:关于向2026年限制性股票激励计划激励对象首次授予限制性股票的公告",
-    "url": "https://data.eastmoney.com/notices/detail/300502/AN202609071829104258.html",
-    "content": "股权激励进展公告",
-    "event_type": "一般动态",
-    "importance_score": 54,
-    "importance_level": "一般",
-    "sentiment": "中性",
-    "impact": "当前未识别出明确财务影响，建议快速浏览原文",
-    "industry": "光模块",
-    "priority": "high",
-    "event_id": "f34678d591e74d89454f",
-    "fetched_at": "2026-09-10T03:14:49"
-  },
-  {
-    "stock_code": "300502",
-    "company_name": "新易盛",
-    "event_time": "2026-09-07T00:00:00",
-    "source_type": "公司公告",
-    "title": "新易盛:北京国枫律师事务所关于公司2026年第三次临时股东会的法律意见书",
-    "url": "https://data.eastmoney.com/notices/detail/300502/AN202609071829104263.html",
-    "content": "法律意见书",
-    "event_type": "一般动态",
-    "importance_score": 54,
-    "importance_level": "一般",
-    "sentiment": "中性",
-    "impact": "当前未识别出明确财务影响，建议快速浏览原文",
-    "industry": "光模块",
-    "priority": "high",
-    "event_id": "6195c853098bd6cf8ea7",
-    "fetched_at": "2026-09-10T03:14:49"
-  },
-  {
-    "stock_code": "300502",
-    "company_name": "新易盛",
-    "event_time": "2026-09-07T00:00:00",
-    "source_type": "公司公告",
-    "title": "新易盛:成都新易盛通信技术股份有限公司2026年第三次临时股东会决议公告",
-    "url": "https://data.eastmoney.com/notices/detail/300502/AN202609071829104255.html",
-    "content": "股东大会决议公告",
-    "event_type": "一般动态",
-    "importance_score": 54,
-    "importance_level": "一般",
-    "sentiment": "中性",
-    "impact": "当前未识别出明确财务影响，建议快速浏览原文",
-    "industry": "光模块",
-    "priority": "high",
-    "event_id": "16c14864c60b7f839e12",
-    "fetched_at": "2026-09-10T03:14:49"
-  },
-  {
-    "stock_code": "300502",
-    "company_name": "新易盛",
-    "event_time": "2026-09-07T00:00:00",
-    "source_type": "公司公告",
-    "title": "新易盛:关于调整2026年限制性股票激励计划首次授予激励对象名单的公告",
-    "url": "https://data.eastmoney.com/notices/detail/300502/AN202609071829104246.html",
-    "content": "股权激励对象名单",
-    "event_type": "一般动态",
-    "importance_score": 54,
-    "importance_level": "一般",
-    "sentiment": "中性",
-    "impact": "当前未识别出明确财务影响，建议快速浏览原文",
-    "industry": "光模块",
-    "priority": "high",
-    "event_id": "331a9f22a7aef4dc04f2",
-    "fetched_at": "2026-09-10T03:14:49"
-  },
-  {
-    "stock_code": "300502",
-    "company_name": "新易盛",
-    "event_time": "2026-09-07T00:00:00",
-    "source_type": "公司公告",
-    "title": "新易盛:关于2026年限制性股票激励计划内幕信息知情人买卖公司股票情况的自查报告",
-    "url": "https://data.eastmoney.com/notices/detail/300502/AN202609071829104249.html",
-    "content": "自查报告",
-    "event_type": "一般动态",
-    "importance_score": 54,
-    "importance_level": "一般",
-    "sentiment": "中性",
-    "impact": "当前未识别出明确财务影响，建议快速浏览原文",
-    "industry": "光模块",
-    "priority": "high",
-    "event_id": "305f903b111b53497475",
-    "fetched_at": "2026-09-10T03:14:49"
-  },
-  {
-    "stock_code": "300502",
-    "company_name": "新易盛",
-    "event_time": "2026-09-07T00:00:00",
-    "source_type": "公司公告",
-    "title": "新易盛:北京国枫律师事务所关于公司2026年限制性股票激励计划调整及首次授予事项的法律意见书",
-    "url": "https://data.eastmoney.com/notices/detail/300502/AN202609071829104153.html",
-    "content": "法律意见书",
-    "event_type": "一般动态",
-    "importance_score": 54,
-    "importance_level": "一般",
-    "sentiment": "中性",
-    "impact": "当前未识别出明确财务影响，建议快速浏览原文",
-    "industry": "光模块",
-    "priority": "high",
-    "event_id": "0dae9661be6e0b2a194e",
-    "fetched_at": "2026-09-10T03:14:49"
   }
 ]
