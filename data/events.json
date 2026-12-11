@@ -2,6 +2,132 @@
   {
     "stock_code": "300502",
     "company_name": "新易盛",
+    "event_time": "2026-12-11T21:17:00",
+    "source_type": "新闻-证券时报网",
+    "title": "31只个股大宗交易超5000万元",
+    "url": "http://finance.eastmoney.com/a/202612113953832532.html",
+    "content": "20.84 20872.33 11 1001.55 0.00 688820 盛合晶微 -9.21 152.10 127.31 19363.85 2 152.10 0.00 688169 石头科技 4.72 171.20 107.36 18380.03 6 171.20 0.00 300502",
+    "event_type": "一般动态",
+    "importance_score": 45,
+    "importance_level": "低",
+    "sentiment": "中性",
+    "impact": "当前未识别出明确财务影响，建议快速浏览原文",
+    "industry": "光模块",
+    "priority": "high",
+    "event_id": "43530e80153f2b1e30c3",
+    "fetched_at": "2026-12-11T13:48:37"
+  },
+  {
+    "stock_code": "300308",
+    "company_name": "中际旭创",
+    "event_time": "2026-12-11T21:17:00",
+    "source_type": "新闻-证券时报网",
+    "title": "31只个股大宗交易超5000万元",
+    "url": "http://finance.eastmoney.com/a/202612113953832532.html",
+    "content": "65.42 42980.94 2 657.00 0.00 688347 华虹宏力 -6.41 201.03 196.73 39548.62 6 201.03 0.00 688120 华海清科 -6.07 221.58 129.95 28794.32 7 221.58 0.00 300308",
+    "event_type": "一般动态",
+    "importance_score": 45,
+    "importance_level": "低",
+    "sentiment": "中性",
+    "impact": "当前未识别出明确财务影响，建议快速浏览原文",
+    "industry": "光模块",
+    "priority": "high",
+    "event_id": "1410b907418bddafd12d",
+    "fetched_at": "2026-12-11T13:48:38"
+  },
+  {
+    "stock_code": "300394",
+    "company_name": "天孚通信",
+    "event_time": "2026-12-11T21:13:28",
+    "source_type": "新闻-澎湃新闻",
+    "title": "新易盛实控人高光荣质押350万股，用于第三方融资担保",
+    "url": "http://finance.eastmoney.com/a/202612113953792944.html",
+    "content": "在A股市场上，新易盛、中际旭创（300308.SZ）、天孚通信（300394.SZ）三家光模块龙头企业常被投资者称为“易中天”组合。 官网资料显示，新易盛成立于2008年，并于2010年被认证为国家高新技术企业，是一家领先的光模块解决方案与服务提供商。",
+    "event_type": "股东与资本运作",
+    "importance_score": 74,
+    "importance_level": "重大",
+    "sentiment": "中性",
+    "impact": "可能影响供需结构、治理预期或每股价值",
+    "industry": "光器件",
+    "priority": "high",
+    "event_id": "def0c5b1c382e17b23d1",
+    "fetched_at": "2026-12-11T13:48:37"
+  },
+  {
+    "stock_code": "300502",
+    "company_name": "新易盛",
+    "event_time": "2026-12-11T18:23:27",
+    "source_type": "新闻-财联社",
+    "title": "新易盛：实控人质押350万股用于第三方融资担保",
+    "url": "http://finance.eastmoney.com/a/202612113953606489.html",
+    "content": "新易盛300502.SZ)公告称，公司控股股东、实际控制人高光荣将其所持公司350万股股份质押给中国农业银行成都总府支行，占其所持股份比例4.03%，占公司总股本比例0.25%，质押用途为第三方融资提供质押担保。",
+    "event_type": "控制权/并购重组",
+    "importance_score": 95,
+    "importance_level": "紧急",
+    "sentiment": "中性",
+    "impact": "可能改变公司资产结构、治理或估值框架",
+    "industry": "光模块",
+    "priority": "high",
+    "event_id": "44a33ba4e58cc73b7a7d",
+    "fetched_at": "2026-12-11T13:48:37"
+  },
+  {
+    "stock_code": "300502",
+    "company_name": "新易盛",
+    "event_time": "2026-12-11T16:06:00",
+    "source_type": "新闻-证券时报网",
+    "title": "12月11日31只股盘后交易额超千万元",
+    "url": "http://finance.eastmoney.com/a/202612113953472852.html",
+    "content": "82.05 -0.16 19.78 1623.24 688825 长鑫科技 39.77 -4.74 37.80 1503.22 300604 长川科技 225.29 -4.46 6.58 1482.41 688702 盛科通信-U 231.66 -4.55 5.60 1297.69 300502",
+    "event_type": "一般动态",
+    "importance_score": 45,
+    "importance_level": "低",
+    "sentiment": "中性",
+    "impact": "当前未识别出明确财务影响，建议快速浏览原文",
+    "industry": "光模块",
+    "priority": "high",
+    "event_id": "27957cef31065ae665b6",
+    "fetched_at": "2026-12-11T13:48:37"
+  },
+  {
+    "stock_code": "300308",
+    "company_name": "中际旭创",
+    "event_time": "2026-12-11T16:06:00",
+    "source_type": "新闻-证券时报网",
+    "title": "12月11日31只股盘后交易额超千万元",
+    "url": "http://finance.eastmoney.com/a/202612113953472852.html",
+    "content": "（数据宝） 12月11日盘后交易额排名 代码 简称 收盘价 （元） 涨跌幅 （%） 盘后成交量 （万股） 盘后交易额 （万元） 300308 中际旭创 416.75 0.77 58.73 24475.73 688072 拓荆科技 657.00 0.29 20.46 13441.37",
+    "event_type": "一般动态",
+    "importance_score": 45,
+    "importance_level": "低",
+    "sentiment": "中性",
+    "impact": "当前未识别出明确财务影响，建议快速浏览原文",
+    "industry": "光模块",
+    "priority": "high",
+    "event_id": "0e48174650c53c8b7eee",
+    "fetched_at": "2026-12-11T13:48:38"
+  },
+  {
+    "stock_code": "300394",
+    "company_name": "天孚通信",
+    "event_time": "2026-12-11T09:40:00",
+    "source_type": "新闻-证券时报网",
+    "title": "21股受融资客青睐，净买入超亿元",
+    "url": "http://finance.eastmoney.com/a/202612113953256069.html",
+    "content": "电子 688120 华海清科 -0.05 12709.81 121623.56 1.04 电子 300750 宁德时代 1.27 11729.51 1444893.18 1.68 电力设备 002579 中京电子 10.01 11035.39 61001.38 6.22 电子 300394",
+    "event_type": "股东与资本运作",
+    "importance_score": 74,
+    "importance_level": "重大",
+    "sentiment": "中性",
+    "impact": "可能影响供需结构、治理预期或每股价值",
+    "industry": "光器件",
+    "priority": "high",
+    "event_id": "e18ca1ba332caf9c3d47",
+    "fetched_at": "2026-12-11T13:48:37"
+  },
+  {
+    "stock_code": "300502",
+    "company_name": "新易盛",
     "event_time": "2026-12-10T18:56:00",
     "source_type": "新闻-21世纪经济报道",
     "title": "新易盛董事会换届选举，提名2名90后",
@@ -15,7 +141,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "d7f86cb54b3d49682958",
-    "fetched_at": "2026-12-10T13:09:03"
+    "fetched_at": "2026-12-11T13:48:37"
   },
   {
     "stock_code": "300394",
@@ -33,7 +159,7 @@
     "industry": "光器件",
     "priority": "high",
     "event_id": "310879ae068ea0d92046",
-    "fetched_at": "2026-12-10T13:09:04"
+    "fetched_at": "2026-12-11T13:48:37"
   },
   {
     "stock_code": "300502",
@@ -51,7 +177,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "c05ebbcf1a3457160639",
-    "fetched_at": "2026-12-10T13:09:03"
+    "fetched_at": "2026-12-11T13:48:37"
   },
   {
     "stock_code": "300502",
@@ -69,7 +195,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "8139259649ee8b5b6f1a",
-    "fetched_at": "2026-12-10T13:09:03"
+    "fetched_at": "2026-12-11T13:48:37"
   },
   {
     "stock_code": "300502",
@@ -105,7 +231,7 @@
     "industry": "光器件",
     "priority": "high",
     "event_id": "0e6dae94b795de50517f",
-    "fetched_at": "2026-12-10T13:09:04"
+    "fetched_at": "2026-12-11T13:48:37"
   },
   {
     "stock_code": "300308",
@@ -141,7 +267,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "548a3b9d079b46fb6d92",
-    "fetched_at": "2026-12-10T13:09:06"
+    "fetched_at": "2026-12-11T13:48:38"
   },
   {
     "stock_code": "300394",
@@ -195,7 +321,7 @@
     "industry": "光器件",
     "priority": "high",
     "event_id": "18170b5e4543337a2c4a",
-    "fetched_at": "2026-12-10T13:09:04"
+    "fetched_at": "2026-12-11T13:48:37"
   },
   {
     "stock_code": "300308",
@@ -267,7 +393,7 @@
     "industry": "光器件",
     "priority": "high",
     "event_id": "738b8383101253d408f3",
-    "fetched_at": "2026-12-10T13:09:04"
+    "fetched_at": "2026-12-11T13:48:37"
   },
   {
     "stock_code": "300308",
@@ -357,7 +483,7 @@
     "industry": "光器件",
     "priority": "high",
     "event_id": "1de98ffacc3e5ef8c3b4",
-    "fetched_at": "2026-12-10T13:09:04"
+    "fetched_at": "2026-12-11T13:48:37"
   },
   {
     "stock_code": "300308",
@@ -10384,113 +10510,5 @@
     "priority": "high",
     "event_id": "b55adae0f6be32b95abc",
     "fetched_at": "2026-09-15T03:33:11"
-  },
-  {
-    "stock_code": "300502",
-    "company_name": "新易盛",
-    "event_time": "2026-09-12T00:00:00",
-    "source_type": "公司公告",
-    "title": "新易盛:300502新易盛投资者关系管理信息20260911",
-    "url": "https://data.eastmoney.com/notices/detail/300502/AN202609121829313091.html",
-    "content": "调研活动",
-    "event_type": "投资者交流",
-    "importance_score": 67,
-    "importance_level": "一般",
-    "sentiment": "中性",
-    "impact": "可用于更新经营趋势和市场预期",
-    "industry": "光模块",
-    "priority": "high",
-    "event_id": "c3b8cd3b3e432a46e8bf",
-    "fetched_at": "2026-09-15T03:33:11"
-  },
-  {
-    "stock_code": "300502",
-    "company_name": "新易盛",
-    "event_time": "2026-09-11T20:12:20",
-    "source_type": "新闻-金融投资报",
-    "title": "个股普跌，光通信龙头逆势大涨！背后原因找到了→",
-    "url": "http://finance.eastmoney.com/a/202609113872251842.html",
-    "content": "但在市场回调过程中，光通信行业龙头表现抢眼，截至9月11日收盘，中际旭创（300308）大涨4.03%、新易盛（300502）大涨2.94%。 在业内看来，光通信龙头逆势大涨，和一则消息不无关系。消息面上，美国联邦通信委员会(FCC)相关最终规则正式落地。",
-    "event_type": "行业/市场新闻",
-    "importance_score": 59,
-    "importance_level": "一般",
-    "sentiment": "中性",
-    "impact": "需结合公司产业链位置判断间接影响",
-    "industry": "光模块",
-    "priority": "high",
-    "event_id": "4e246ef0bf21bf7e145b",
-    "fetched_at": "2026-09-14T03:32:06"
-  },
-  {
-    "stock_code": "300308",
-    "company_name": "中际旭创",
-    "event_time": "2026-09-11T17:24:39",
-    "source_type": "新闻-南方财经网",
-    "title": "中际旭创：9月11日斥资29785.77万元回购32.82万股",
-    "url": "http://finance.eastmoney.com/a/202609113872150072.html",
-    "content": "南财智讯9月11日电，中际旭创（300308）发布翌日披露报表，公司于2026年9月11日通过深圳证券交易所以集中竞价方式回购A股普通股328200股，每股最高回购价910.58元，每股最低回购价903.01元，付出的总代价297857743元。回购股份拟持作库存股份。",
-    "event_type": "股东与资本运作",
-    "importance_score": 74,
-    "importance_level": "重大",
-    "sentiment": "偏正面",
-    "impact": "可能影响供需结构、治理预期或每股价值",
-    "industry": "光模块",
-    "priority": "high",
-    "event_id": "4378c241752b40bd7877",
-    "fetched_at": "2026-09-14T03:32:09"
-  },
-  {
-    "stock_code": "300394",
-    "company_name": "天孚通信",
-    "event_time": "2026-09-11T16:49:00",
-    "source_type": "新闻-证券时报网",
-    "title": "52.78亿元主力资金今日抢筹通信板块",
-    "url": "http://finance.eastmoney.com/a/202609113872119753.html",
-    "content": "5058.66 600776 东方通信 4.02 6.12 3947.44 300183 东软载波 9.20 7.06 3548.37 600050 中国联通 0.24 0.55 2883.64 通信行业资金流出榜 代码 简称 今日涨跌幅（%） 今日换手率（%） 主力资金流量（万元） 300394",
-    "event_type": "行业/市场新闻",
-    "importance_score": 59,
-    "importance_level": "一般",
-    "sentiment": "中性",
-    "impact": "需结合公司产业链位置判断间接影响",
-    "industry": "光器件",
-    "priority": "high",
-    "event_id": "08228c6b1cb4fb2bac1d",
-    "fetched_at": "2026-09-13T03:20:46"
-  },
-  {
-    "stock_code": "300502",
-    "company_name": "新易盛",
-    "event_time": "2026-09-11T16:12:00",
-    "source_type": "新闻-证券时报网",
-    "title": "9月11日盘后固定价格交易额10.50亿元",
-    "url": "http://finance.eastmoney.com/a/202609113872070678.html",
-    "content": "601138 工业富联 64.07 0.25 9.40 602.26 688825 长鑫科技 56.73 -0.82 10.47 593.99 002384 东山精密 194.42 0.35 3.04 591.04 600183 生益科技 148.43 1.00 3.88 575.91 300502",
-    "event_type": "行业/市场新闻",
-    "importance_score": 59,
-    "importance_level": "一般",
-    "sentiment": "中性",
-    "impact": "需结合公司产业链位置判断间接影响",
-    "industry": "光模块",
-    "priority": "high",
-    "event_id": "4f9eee7e92e6fc8afc0e",
-    "fetched_at": "2026-09-14T03:32:06"
-  },
-  {
-    "stock_code": "300502",
-    "company_name": "新易盛",
-    "event_time": "2026-09-11T15:55:43",
-    "source_type": "新闻-金融投资网",
-    "title": "个股普跌，为何光通信龙头逆势大涨？",
-    "url": "http://finance.eastmoney.com/a/202609113872063591.html",
-    "content": "但在市场回调过程中，光通信行业龙头表现抢眼，截至9月11日收盘，中际旭创(300308)大涨4.03%、新易盛300502大涨2.94%。 在业内看来，光通信龙头逆势大涨，和一则消息不无关系。消息面上，美国联邦通信委员会(FCC)相关最终规则正式落地。",
-    "event_type": "行业/市场新闻",
-    "importance_score": 59,
-    "importance_level": "一般",
-    "sentiment": "中性",
-    "impact": "需结合公司产业链位置判断间接影响",
-    "industry": "光模块",
-    "priority": "high",
-    "event_id": "9d36cbaab87358149d19",
-    "fetched_at": "2026-09-14T03:32:06"
   }
 ]
