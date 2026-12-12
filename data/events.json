@@ -15,7 +15,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "43530e80153f2b1e30c3",
-    "fetched_at": "2026-12-11T13:48:37"
+    "fetched_at": "2026-12-12T13:46:23"
   },
   {
     "stock_code": "300308",
@@ -33,7 +33,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "1410b907418bddafd12d",
-    "fetched_at": "2026-12-11T13:48:38"
+    "fetched_at": "2026-12-12T13:46:25"
   },
   {
     "stock_code": "300394",
@@ -51,7 +51,7 @@
     "industry": "光器件",
     "priority": "high",
     "event_id": "def0c5b1c382e17b23d1",
-    "fetched_at": "2026-12-11T13:48:37"
+    "fetched_at": "2026-12-12T13:46:25"
   },
   {
     "stock_code": "300502",
@@ -69,7 +69,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "44a33ba4e58cc73b7a7d",
-    "fetched_at": "2026-12-11T13:48:37"
+    "fetched_at": "2026-12-12T13:46:23"
   },
   {
     "stock_code": "300502",
@@ -87,7 +87,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "27957cef31065ae665b6",
-    "fetched_at": "2026-12-11T13:48:37"
+    "fetched_at": "2026-12-12T13:46:23"
   },
   {
     "stock_code": "300308",
@@ -105,7 +105,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "0e48174650c53c8b7eee",
-    "fetched_at": "2026-12-11T13:48:38"
+    "fetched_at": "2026-12-12T13:46:25"
   },
   {
     "stock_code": "300394",
@@ -123,7 +123,7 @@
     "industry": "光器件",
     "priority": "high",
     "event_id": "e18ca1ba332caf9c3d47",
-    "fetched_at": "2026-12-11T13:48:37"
+    "fetched_at": "2026-12-12T13:46:25"
   },
   {
     "stock_code": "300502",
@@ -141,7 +141,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "d7f86cb54b3d49682958",
-    "fetched_at": "2026-12-11T13:48:37"
+    "fetched_at": "2026-12-12T13:46:23"
   },
   {
     "stock_code": "300394",
@@ -159,7 +159,7 @@
     "industry": "光器件",
     "priority": "high",
     "event_id": "310879ae068ea0d92046",
-    "fetched_at": "2026-12-11T13:48:37"
+    "fetched_at": "2026-12-12T13:46:25"
   },
   {
     "stock_code": "300502",
@@ -177,7 +177,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "c05ebbcf1a3457160639",
-    "fetched_at": "2026-12-11T13:48:37"
+    "fetched_at": "2026-12-12T13:46:23"
   },
   {
     "stock_code": "300502",
@@ -195,7 +195,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "8139259649ee8b5b6f1a",
-    "fetched_at": "2026-12-11T13:48:37"
+    "fetched_at": "2026-12-12T13:46:23"
   },
   {
     "stock_code": "300502",
@@ -231,7 +231,7 @@
     "industry": "光器件",
     "priority": "high",
     "event_id": "0e6dae94b795de50517f",
-    "fetched_at": "2026-12-11T13:48:37"
+    "fetched_at": "2026-12-12T13:46:25"
   },
   {
     "stock_code": "300308",
@@ -267,7 +267,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "548a3b9d079b46fb6d92",
-    "fetched_at": "2026-12-11T13:48:38"
+    "fetched_at": "2026-12-12T13:46:25"
   },
   {
     "stock_code": "300394",
@@ -321,7 +321,7 @@
     "industry": "光器件",
     "priority": "high",
     "event_id": "18170b5e4543337a2c4a",
-    "fetched_at": "2026-12-11T13:48:37"
+    "fetched_at": "2026-12-12T13:46:25"
   },
   {
     "stock_code": "300308",
@@ -10492,23 +10492,5 @@
     "priority": "high",
     "event_id": "dfe3d7df55d54341222a",
     "fetched_at": "2026-09-17T03:35:05"
-  },
-  {
-    "stock_code": "300502",
-    "company_name": "新易盛",
-    "event_time": "2026-09-12T16:33:00",
-    "source_type": "新闻-证券时报网",
-    "title": "新易盛：与客户NPO产品合作进展顺利 预计2027年有批量交付需求",
-    "url": "http://finance.eastmoney.com/a/202609123872727684.html",
-    "content": "人民财讯9月12日电，新易盛300502近日在业绩说明会上表示，NPO产品具体的放量进度取决于市场及客户的需求情况，公司目前与相关客户在NPO产品的合作进展顺利，预计2027年有批量交付需求，2028年有望实现规模化需求和大批量供货。",
-    "event_type": "投资者交流",
-    "importance_score": 62,
-    "importance_level": "一般",
-    "sentiment": "偏正面",
-    "impact": "可用于更新经营趋势和市场预期",
-    "industry": "光模块",
-    "priority": "high",
-    "event_id": "b55adae0f6be32b95abc",
-    "fetched_at": "2026-09-15T03:33:11"
   }
 ]
