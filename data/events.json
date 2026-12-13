@@ -15,7 +15,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "43530e80153f2b1e30c3",
-    "fetched_at": "2026-12-12T13:46:23"
+    "fetched_at": "2026-12-13T11:49:21"
   },
   {
     "stock_code": "300308",
@@ -33,7 +33,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "1410b907418bddafd12d",
-    "fetched_at": "2026-12-12T13:46:25"
+    "fetched_at": "2026-12-13T11:49:23"
   },
   {
     "stock_code": "300394",
@@ -51,7 +51,7 @@
     "industry": "光器件",
     "priority": "high",
     "event_id": "def0c5b1c382e17b23d1",
-    "fetched_at": "2026-12-12T13:46:25"
+    "fetched_at": "2026-12-13T11:49:22"
   },
   {
     "stock_code": "300502",
@@ -69,7 +69,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "44a33ba4e58cc73b7a7d",
-    "fetched_at": "2026-12-12T13:46:23"
+    "fetched_at": "2026-12-13T11:49:21"
   },
   {
     "stock_code": "300502",
@@ -87,7 +87,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "27957cef31065ae665b6",
-    "fetched_at": "2026-12-12T13:46:23"
+    "fetched_at": "2026-12-13T11:49:21"
   },
   {
     "stock_code": "300308",
@@ -105,7 +105,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "0e48174650c53c8b7eee",
-    "fetched_at": "2026-12-12T13:46:25"
+    "fetched_at": "2026-12-13T11:49:23"
   },
   {
     "stock_code": "300394",
@@ -123,7 +123,7 @@
     "industry": "光器件",
     "priority": "high",
     "event_id": "e18ca1ba332caf9c3d47",
-    "fetched_at": "2026-12-12T13:46:25"
+    "fetched_at": "2026-12-13T11:49:22"
   },
   {
     "stock_code": "300502",
@@ -141,7 +141,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "d7f86cb54b3d49682958",
-    "fetched_at": "2026-12-12T13:46:23"
+    "fetched_at": "2026-12-13T11:49:21"
   },
   {
     "stock_code": "300394",
@@ -159,7 +159,7 @@
     "industry": "光器件",
     "priority": "high",
     "event_id": "310879ae068ea0d92046",
-    "fetched_at": "2026-12-12T13:46:25"
+    "fetched_at": "2026-12-13T11:49:22"
   },
   {
     "stock_code": "300502",
@@ -177,7 +177,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "c05ebbcf1a3457160639",
-    "fetched_at": "2026-12-12T13:46:23"
+    "fetched_at": "2026-12-13T11:49:21"
   },
   {
     "stock_code": "300502",
@@ -195,7 +195,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "8139259649ee8b5b6f1a",
-    "fetched_at": "2026-12-12T13:46:23"
+    "fetched_at": "2026-12-13T11:49:21"
   },
   {
     "stock_code": "300502",
@@ -231,7 +231,7 @@
     "industry": "光器件",
     "priority": "high",
     "event_id": "0e6dae94b795de50517f",
-    "fetched_at": "2026-12-12T13:46:25"
+    "fetched_at": "2026-12-13T11:49:22"
   },
   {
     "stock_code": "300308",
@@ -267,7 +267,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "548a3b9d079b46fb6d92",
-    "fetched_at": "2026-12-12T13:46:25"
+    "fetched_at": "2026-12-13T11:49:23"
   },
   {
     "stock_code": "300394",
@@ -10402,95 +10402,5 @@
     "priority": "high",
     "event_id": "defccc6818d6987f7ee2",
     "fetched_at": "2026-09-16T03:29:22"
-  },
-  {
-    "stock_code": "300394",
-    "company_name": "天孚通信",
-    "event_time": "2026-09-14T09:42:00",
-    "source_type": "新闻-证券时报网",
-    "title": "杠杆资金连续三日减仓创业板股",
-    "url": "http://finance.eastmoney.com/a/202609143873094195.html",
-    "content": "（数据宝） 创业板融资余额变动排名 代码 简称 最新融资余额（亿元） 其间增减（亿元） 代码 简称 最新融资余额（亿元） 其间增减（亿元） 300394 天孚通信 74.91 2.84 300750 宁德时代 237.82 -4.56 300408 三环集团 38.58 2.23",
-    "event_type": "股东与资本运作",
-    "importance_score": 74,
-    "importance_level": "重大",
-    "sentiment": "中性",
-    "impact": "可能影响供需结构、治理预期或每股价值",
-    "industry": "光器件",
-    "priority": "high",
-    "event_id": "5bda1a9d955e6653fe68",
-    "fetched_at": "2026-09-16T03:29:20"
-  },
-  {
-    "stock_code": "300502",
-    "company_name": "新易盛",
-    "event_time": "2026-09-14T09:40:00",
-    "source_type": "新闻-证券时报网",
-    "title": "13股获融资客大手笔净买入",
-    "url": "http://finance.eastmoney.com/a/202609143873091575.html",
-    "content": "（数据宝） 9月11日融资客净买入金额排名 代码 简称 9月11日涨跌幅（%） 融资净买入额（万元） 最新融资余额（万元） 占流通市值比例（%） 所属行业 688801 C燧原-U 179.22 73158.07 73158.07 10.29 电子 300502 新易盛 2.94",
-    "event_type": "股东与资本运作",
-    "importance_score": 74,
-    "importance_level": "重大",
-    "sentiment": "中性",
-    "impact": "可能影响供需结构、治理预期或每股价值",
-    "industry": "光模块",
-    "priority": "high",
-    "event_id": "aa66af03cc313e6ba9e0",
-    "fetched_at": "2026-09-16T03:29:19"
-  },
-  {
-    "stock_code": "300308",
-    "company_name": "中际旭创",
-    "event_time": "2026-09-14T09:40:00",
-    "source_type": "新闻-证券时报网",
-    "title": "13股获融资客大手笔净买入",
-    "url": "http://finance.eastmoney.com/a/202609143873091575.html",
-    "content": "月11日涨跌幅（%） 融资净买入额（万元） 最新融资余额（万元） 占流通市值比例（%） 所属行业 688801 C燧原-U 179.22 73158.07 73158.07 10.29 电子 300502 新易盛 2.94 50133.49 1968329.26 3.71 通信 300308",
-    "event_type": "股东与资本运作",
-    "importance_score": 74,
-    "importance_level": "重大",
-    "sentiment": "中性",
-    "impact": "可能影响供需结构、治理预期或每股价值",
-    "industry": "光模块",
-    "priority": "high",
-    "event_id": "8afbffa813023ca974a2",
-    "fetched_at": "2026-09-14T03:32:09"
-  },
-  {
-    "stock_code": "300502",
-    "company_name": "新易盛",
-    "event_time": "2026-09-14T07:02:02",
-    "source_type": "新闻-上海证券报",
-    "title": "上证早知道｜300502，1.6T光模块放量节奏有望加快；重要发布会，今日举行",
-    "url": "http://finance.eastmoney.com/a/202609143872936112.html",
-    "content": "机构调研 ○新易盛（300502）表示，结合目前的客户需求指引及订单等情况，预计行业景气度持续高位。1.6T和800G是今年交付的主力产品。今年800G产品出货量持续提升，已成为出货的主力产品。公司预计1.6T光模块下半年放量节奏将进一步加快。",
-    "event_type": "重大合同/订单",
-    "importance_score": 83,
-    "importance_level": "重大",
-    "sentiment": "偏正面",
-    "impact": "可能影响未来收入确认和订单能见度",
-    "industry": "光模块",
-    "priority": "high",
-    "event_id": "a0f9f46e0e6bf6c63954",
-    "fetched_at": "2026-09-17T03:35:03"
-  },
-  {
-    "stock_code": "300308",
-    "company_name": "中际旭创",
-    "event_time": "2026-09-14T00:00:00",
-    "source_type": "公司公告",
-    "title": "中际旭创:H股公告(翌日披露报表)",
-    "url": "https://data.eastmoney.com/notices/detail/300308/AN202609141829378108.html",
-    "content": "其他",
-    "event_type": "一般动态",
-    "importance_score": 54,
-    "importance_level": "一般",
-    "sentiment": "中性",
-    "impact": "当前未识别出明确财务影响，建议快速浏览原文",
-    "industry": "光模块",
-    "priority": "high",
-    "event_id": "dfe3d7df55d54341222a",
-    "fetched_at": "2026-09-17T03:35:05"
   }
 ]
