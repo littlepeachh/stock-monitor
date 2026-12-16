@@ -1,5 +1,77 @@
 [
   {
+    "stock_code": "300502",
+    "company_name": "新易盛",
+    "event_time": "2026-12-16T17:34:00",
+    "source_type": "新闻-证券时报网",
+    "title": "通信行业今日净流入资金55.73亿元，中际旭创等9股净流入资金超亿元",
+    "url": "http://finance.eastmoney.com/a/202612163956948849.html",
+    "content": "（数据宝） 通信行业资金流入榜 代码 简称 今日涨跌幅（%） 今日换手率（%） 主力资金流量（万元） 300308 中际旭创 6.41 4.30 194187.62 300502 新易盛 5.37 7.41 139548.41 300394 天孚通信 6.29 6.57 134007.37",
+    "event_type": "行业/市场新闻",
+    "importance_score": 59,
+    "importance_level": "一般",
+    "sentiment": "中性",
+    "impact": "需结合公司产业链位置判断间接影响",
+    "industry": "光模块",
+    "priority": "high",
+    "event_id": "cc9d68086b742fed2da1",
+    "fetched_at": "2026-12-16T11:04:55"
+  },
+  {
+    "stock_code": "300502",
+    "company_name": "新易盛",
+    "event_time": "2026-12-16T16:29:00",
+    "source_type": "新闻-证券时报网",
+    "title": "12月16日17只股盘后交易额超500万元",
+    "url": "http://finance.eastmoney.com/a/202612163956899840.html",
+    "content": "（数据宝） 12月16日盘后交易额排名 代码 简称 收盘价 （元） 涨跌幅 （%） 盘后成交量 （万股） 盘后交易额 （万元） 300502 新易盛 199.15 5.37 6.90 1374.14 002017 东信和平 16.16 3.13 84.40 1363.90 002086",
+    "event_type": "一般动态",
+    "importance_score": 45,
+    "importance_level": "低",
+    "sentiment": "中性",
+    "impact": "当前未识别出明确财务影响，建议快速浏览原文",
+    "industry": "光模块",
+    "priority": "high",
+    "event_id": "c1f595b4ab2ec7978120",
+    "fetched_at": "2026-12-16T11:04:55"
+  },
+  {
+    "stock_code": "300394",
+    "company_name": "天孚通信",
+    "event_time": "2026-12-16T16:29:00",
+    "source_type": "新闻-证券时报网",
+    "title": "12月16日17只股盘后交易额超500万元",
+    "url": "http://finance.eastmoney.com/a/202612163956899840.html",
+    "content": "常山北明 20.39 -10.02 42.74 871.47 002268 电科网安 23.65 1.50 36.73 868.66 002384 东山精密 77.12 4.06 10.25 790.48 002261 拓维信息 26.87 3.31 28.68 770.63 300394",
+    "event_type": "一般动态",
+    "importance_score": 45,
+    "importance_level": "低",
+    "sentiment": "中性",
+    "impact": "当前未识别出明确财务影响，建议快速浏览原文",
+    "industry": "光器件",
+    "priority": "high",
+    "event_id": "6212f79ead07d95bbbe4",
+    "fetched_at": "2026-12-16T11:04:56"
+  },
+  {
+    "stock_code": "300308",
+    "company_name": "中际旭创",
+    "event_time": "2026-12-16T16:29:00",
+    "source_type": "新闻-证券时报网",
+    "title": "12月16日17只股盘后交易额超500万元",
+    "url": "http://finance.eastmoney.com/a/202612163956899840.html",
+    "content": "涨跌幅 （%） 盘后成交量 （万股） 盘后交易额 （万元） 300502 新易盛 199.15 5.37 6.90 1374.14 002017 东信和平 16.16 3.13 84.40 1363.90 002086 东方海洋 6.98 4.49 192.47 1343.44 300308",
+    "event_type": "一般动态",
+    "importance_score": 45,
+    "importance_level": "低",
+    "sentiment": "中性",
+    "impact": "当前未识别出明确财务影响，建议快速浏览原文",
+    "industry": "光模块",
+    "priority": "high",
+    "event_id": "4d93100ba4c2984aad8a",
+    "fetched_at": "2026-12-16T11:04:56"
+  },
+  {
     "stock_code": "300394",
     "company_name": "天孚通信",
     "event_time": "2026-12-15T21:22:00",
@@ -15,7 +87,7 @@
     "industry": "光器件",
     "priority": "high",
     "event_id": "824a7a4aad1ded4d8992",
-    "fetched_at": "2026-12-15T18:27:40"
+    "fetched_at": "2026-12-16T11:04:56"
   },
   {
     "stock_code": "300308",
@@ -33,7 +105,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "90ace6b647d408127d7a",
-    "fetched_at": "2026-12-15T18:27:41"
+    "fetched_at": "2026-12-16T11:04:56"
   },
   {
     "stock_code": "300394",
@@ -51,7 +123,7 @@
     "industry": "光器件",
     "priority": "high",
     "event_id": "1df8b715abd9279e8be4",
-    "fetched_at": "2026-12-15T18:27:40"
+    "fetched_at": "2026-12-16T11:04:56"
   },
   {
     "stock_code": "300394",
@@ -69,7 +141,7 @@
     "industry": "光器件",
     "priority": "high",
     "event_id": "78e47035e0baf306baaa",
-    "fetched_at": "2026-12-15T18:27:40"
+    "fetched_at": "2026-12-16T11:04:56"
   },
   {
     "stock_code": "300502",
@@ -105,7 +177,7 @@
     "industry": "光器件",
     "priority": "high",
     "event_id": "3f9461aa808b20e6046c",
-    "fetched_at": "2026-12-15T18:27:40"
+    "fetched_at": "2026-12-16T11:04:56"
   },
   {
     "stock_code": "300502",
@@ -123,7 +195,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "5127512b8fa4c79f17f9",
-    "fetched_at": "2026-12-15T18:27:40"
+    "fetched_at": "2026-12-16T11:04:55"
   },
   {
     "stock_code": "300394",
@@ -141,7 +213,7 @@
     "industry": "光器件",
     "priority": "high",
     "event_id": "95f657f4882f771cbe90",
-    "fetched_at": "2026-12-15T18:27:40"
+    "fetched_at": "2026-12-16T11:04:56"
   },
   {
     "stock_code": "300308",
@@ -177,7 +249,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "5574a6d820ad9b1ea437",
-    "fetched_at": "2026-12-15T18:27:41"
+    "fetched_at": "2026-12-16T11:04:56"
   },
   {
     "stock_code": "300308",
@@ -195,7 +267,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "7f2e1860526d661edeac",
-    "fetched_at": "2026-12-15T18:27:41"
+    "fetched_at": "2026-12-16T11:04:56"
   },
   {
     "stock_code": "300502",
@@ -285,7 +357,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "4484717333a9491f90ab",
-    "fetched_at": "2026-12-15T18:27:40"
+    "fetched_at": "2026-12-16T11:04:55"
   },
   {
     "stock_code": "300394",
@@ -339,7 +411,7 @@
     "industry": "光器件",
     "priority": "high",
     "event_id": "5f5d1ee09a53cc4c6ebf",
-    "fetched_at": "2026-12-15T18:27:40"
+    "fetched_at": "2026-12-16T11:04:56"
   },
   {
     "stock_code": "300502",
@@ -10384,41 +10456,5 @@
     "priority": "high",
     "event_id": "7b4ed71b5dbb59066dbe",
     "fetched_at": "2026-09-18T03:20:31"
-  },
-  {
-    "stock_code": "300502",
-    "company_name": "新易盛",
-    "event_time": "2026-09-17T09:27:00",
-    "source_type": "新闻-证券时报网",
-    "title": "28股获杠杆资金净买入超亿元",
-    "url": "http://finance.eastmoney.com/a/202609173876970611.html",
-    "content": "所属行业 300750 宁德时代 -3.44 66701.72 2451375.82 1.88 电力设备 600176 中国巨石 0.64 45920.61 567106.35 3.01 建筑材料 000636 风华高科 1.86 29449.62 359208.22 5.34 电子 300502",
-    "event_type": "行业/市场新闻",
-    "importance_score": 59,
-    "importance_level": "一般",
-    "sentiment": "中性",
-    "impact": "需结合公司产业链位置判断间接影响",
-    "industry": "光模块",
-    "priority": "high",
-    "event_id": "45bfce291212f4ece841",
-    "fetched_at": "2026-09-20T03:33:58"
-  },
-  {
-    "stock_code": "300308",
-    "company_name": "中际旭创",
-    "event_time": "2026-09-17T00:00:00",
-    "source_type": "公司公告",
-    "title": "中际旭创:H股公告(翌日披露报表)",
-    "url": "https://data.eastmoney.com/notices/detail/300308/AN202609171829525721.html",
-    "content": "其他",
-    "event_type": "一般动态",
-    "importance_score": 54,
-    "importance_level": "一般",
-    "sentiment": "中性",
-    "impact": "当前未识别出明确财务影响，建议快速浏览原文",
-    "industry": "光模块",
-    "priority": "high",
-    "event_id": "8ea691f7fff92edafd97",
-    "fetched_at": "2026-09-20T03:34:01"
   }
 ]
