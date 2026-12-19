@@ -1,5 +1,113 @@
 [
   {
+    "stock_code": "300308",
+    "company_name": "中际旭创",
+    "event_time": "2026-12-18T18:48:29",
+    "source_type": "新闻-中国经营报",
+    "title": "编造发布涉中际旭创虚假信息，行拘！",
+    "url": "http://finance.eastmoney.com/a/202612183959426628.html",
+    "content": "苏州市公安局苏州工业园区分局12月18日发布警情通报称，近日，接中际旭创（300308.SZ）报警称，有网民在网上发布针对该公司管理层的不实信息。接报后，查获违法行为人黄某某（男，33岁）。",
+    "event_type": "一般动态",
+    "importance_score": 45,
+    "importance_level": "低",
+    "sentiment": "中性",
+    "impact": "当前未识别出明确财务影响，建议快速浏览原文",
+    "industry": "光模块",
+    "priority": "high",
+    "event_id": "3c1d5051bbaa0a44bc0d",
+    "fetched_at": "2026-12-19T03:58:01"
+  },
+  {
+    "stock_code": "300502",
+    "company_name": "新易盛",
+    "event_time": "2026-12-18T17:12:00",
+    "source_type": "新闻-证券时报网",
+    "title": "通信行业今日跌1.72%，主力资金净流出57.00亿元",
+    "url": "http://finance.eastmoney.com/a/202612183959090751.html",
+    "content": "339.17 300710 万隆光电 -1.43 3.05 272.95 301419 阿莱德 -1.61 2.49 266.10 688635 长进光子 -3.58 5.39 217.37 通信行业资金流出榜 代码 简称 今日涨跌幅（%） 今日换手率（%） 主力资金流量（万元） 300502",
+    "event_type": "行业/市场新闻",
+    "importance_score": 59,
+    "importance_level": "一般",
+    "sentiment": "中性",
+    "impact": "需结合公司产业链位置判断间接影响",
+    "industry": "光模块",
+    "priority": "high",
+    "event_id": "8296c4ffc673e1285064",
+    "fetched_at": "2026-12-19T03:57:59"
+  },
+  {
+    "stock_code": "300502",
+    "company_name": "新易盛",
+    "event_time": "2026-12-18T17:11:00",
+    "source_type": "新闻-证券时报网",
+    "title": "12月18日3682只股发生盘后交易，中际旭创、国光电器、德豪润达等盘后交易额居前",
+    "url": "http://finance.eastmoney.com/a/202612183959087467.html",
+    "content": "德豪润达 2.01 9.84 801.33 1610.67 002086 东方海洋 6.20 -8.28 248.55 1541.01 002467 二六三 7.73 3.76 195.36 1510.13 301398 星源卓镁 46.20 3.36 30.01 1386.46 300502",
+    "event_type": "一般动态",
+    "importance_score": 45,
+    "importance_level": "低",
+    "sentiment": "中性",
+    "impact": "当前未识别出明确财务影响，建议快速浏览原文",
+    "industry": "光模块",
+    "priority": "high",
+    "event_id": "b5e8cffb548ee4eefb3d",
+    "fetched_at": "2026-12-19T03:57:59"
+  },
+  {
+    "stock_code": "300308",
+    "company_name": "中际旭创",
+    "event_time": "2026-12-18T17:11:00",
+    "source_type": "新闻-证券时报网",
+    "title": "12月18日3682只股发生盘后交易，中际旭创、国光电器、德豪润达等盘后交易额居前",
+    "url": "http://finance.eastmoney.com/a/202612183959087467.html",
+    "content": "（数据宝） 12月18日盘后交易额排名 代码 简称 收盘价 （元） 涨跌幅 （%） 盘后成交量 （万股） 盘后交易额 （万元） 300308 中际旭创 452.00 -1.31 4.80 2171.27 002045 国光电器 13.46 9.97 126.65 1704.75",
+    "event_type": "一般动态",
+    "importance_score": 45,
+    "importance_level": "低",
+    "sentiment": "中性",
+    "impact": "当前未识别出明确财务影响，建议快速浏览原文",
+    "industry": "光模块",
+    "priority": "high",
+    "event_id": "f007811f5374a6ad5ac1",
+    "fetched_at": "2026-12-19T03:58:01"
+  },
+  {
+    "stock_code": "300308",
+    "company_name": "中际旭创",
+    "event_time": "2026-12-18T13:54:36",
+    "source_type": "新闻-时代财经",
+    "title": "编造传播中际旭创管理层虚假信息，一男子已被行政拘留",
+    "url": "http://finance.eastmoney.com/a/202612183958947564.html",
+    "content": "12月18日，苏州市公安局苏州工业园区分局发布警情通报称，近日接中际旭创（300308.SZ）股份有限公司报警，有网民在网上发布针对公司管理层的不实信息。经查，黄某某（男，33岁）为博取眼球，在微信群内编造并发布相关虚假信息，经转发扩散后造成不良影响。",
+    "event_type": "一般动态",
+    "importance_score": 45,
+    "importance_level": "低",
+    "sentiment": "中性",
+    "impact": "当前未识别出明确财务影响，建议快速浏览原文",
+    "industry": "光模块",
+    "priority": "high",
+    "event_id": "6f11afb94b3bf39c8eda",
+    "fetched_at": "2026-12-19T03:58:01"
+  },
+  {
+    "stock_code": "300502",
+    "company_name": "新易盛",
+    "event_time": "2026-12-18T12:01:00",
+    "source_type": "新闻-证券时报网",
+    "title": "新易盛：1.6T光模块已进入大规模放量阶段",
+    "url": "http://finance.eastmoney.com/a/202612183958898078.html",
+    "content": "人民财讯12月18日电，新易盛30050212月18日在互动平台表示，800G和1.6T光模块为公司今年的主力产品，其中1.6T光模块已进入大规模放量阶段。",
+    "event_type": "一般动态",
+    "importance_score": 45,
+    "importance_level": "低",
+    "sentiment": "偏正面",
+    "impact": "当前未识别出明确财务影响，建议快速浏览原文",
+    "industry": "光模块",
+    "priority": "high",
+    "event_id": "e09328a5e027207280c5",
+    "fetched_at": "2026-12-19T03:57:59"
+  },
+  {
     "stock_code": "300502",
     "company_name": "新易盛",
     "event_time": "2026-12-18T09:28:00",
@@ -33,7 +141,7 @@
     "industry": "光器件",
     "priority": "high",
     "event_id": "09246c35fc4583d089dc",
-    "fetched_at": "2026-12-18T04:01:44"
+    "fetched_at": "2026-12-19T03:57:59"
   },
   {
     "stock_code": "300502",
@@ -51,7 +159,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "9fbb171669a166f88f3b",
-    "fetched_at": "2026-12-18T04:01:42"
+    "fetched_at": "2026-12-19T03:57:59"
   },
   {
     "stock_code": "300502",
@@ -105,7 +213,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "f929d48f00c5443f17e5",
-    "fetched_at": "2026-12-18T04:01:42"
+    "fetched_at": "2026-12-19T03:57:59"
   },
   {
     "stock_code": "300394",
@@ -123,7 +231,7 @@
     "industry": "光器件",
     "priority": "high",
     "event_id": "1ce0145e5ecec2b1d99d",
-    "fetched_at": "2026-12-18T04:01:44"
+    "fetched_at": "2026-12-19T03:57:59"
   },
   {
     "stock_code": "300394",
@@ -141,7 +249,7 @@
     "industry": "光器件",
     "priority": "high",
     "event_id": "7f82fe1c8a66cc84785c",
-    "fetched_at": "2026-12-18T04:01:44"
+    "fetched_at": "2026-12-19T03:57:59"
   },
   {
     "stock_code": "300308",
@@ -195,7 +303,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "c1f595b4ab2ec7978120",
-    "fetched_at": "2026-12-18T04:01:42"
+    "fetched_at": "2026-12-19T03:57:59"
   },
   {
     "stock_code": "300394",
@@ -213,7 +321,7 @@
     "industry": "光器件",
     "priority": "high",
     "event_id": "6212f79ead07d95bbbe4",
-    "fetched_at": "2026-12-18T04:01:44"
+    "fetched_at": "2026-12-19T03:57:59"
   },
   {
     "stock_code": "300308",
@@ -10294,41 +10402,5 @@
     "priority": "high",
     "event_id": "44fbc511e33de1e06f73",
     "fetched_at": "2026-09-23T03:28:57"
-  },
-  {
-    "stock_code": "300394",
-    "company_name": "天孚通信",
-    "event_time": "2026-09-19T14:18:00",
-    "source_type": "新闻-21世纪经济报道",
-    "title": "3000亿通信龙头，拟最高斥资80亿元买理财！",
-    "url": "http://finance.eastmoney.com/a/202609193879218820.html",
-    "content": "9月18日，通信龙头天孚通信（300394.SZ）公告称，公司董事会审议通过议案，同意公司及子公司使用不超过80亿元闲置自有资金进行现金管理，用于购买安全性高、流动性好的理财产品。该事项自股东会审议通过之日起12个月内有效，资金可循环滚动使用。议案尚需提交临时股东会审议。",
-    "event_type": "管理层与治理",
-    "importance_score": 69,
-    "importance_level": "一般",
-    "sentiment": "中性",
-    "impact": "可能影响公司治理和战略执行稳定性",
-    "industry": "光器件",
-    "priority": "high",
-    "event_id": "37341441ad62dfcb0537",
-    "fetched_at": "2026-09-22T03:28:00"
-  },
-  {
-    "stock_code": "300394",
-    "company_name": "天孚通信",
-    "event_time": "2026-09-19T11:23:06",
-    "source_type": "新闻-央广财经",
-    "title": "天孚通信计划动用最高80亿元闲置自有资金开展现金管理",
-    "url": "http://finance.eastmoney.com/a/202609193879191419.html",
-    "content": "9月18日，天孚通信（300394.SZ）发布公告称，公司董事会审议通过议案，同意公司及子公司使用不超过80亿元闲置自有资金进行现金管理，用于购买安全性高、流动性好的理财产品。该事项自股东会审议通过之日起12个月内有效，资金可循环滚动使用。议案尚需提交临时股东会审议。",
-    "event_type": "管理层与治理",
-    "importance_score": 69,
-    "importance_level": "一般",
-    "sentiment": "中性",
-    "impact": "可能影响公司治理和战略执行稳定性",
-    "industry": "光器件",
-    "priority": "high",
-    "event_id": "7806d4d73ebfec4173b3",
-    "fetched_at": "2026-09-22T03:28:00"
   }
 ]
