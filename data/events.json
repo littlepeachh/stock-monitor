@@ -1,5 +1,23 @@
 [
   {
+    "stock_code": "300502",
+    "company_name": "新易盛",
+    "event_time": "2026-12-19T16:49:23",
+    "source_type": "新闻-时代财经",
+    "title": "新易盛（300502.SZ）脱水研报：收入确认延后，距年度目标存181.50亿元缺口，NPO接棒决定2027年利润",
+    "url": "http://finance.eastmoney.com/a/202612193959756435.html",
+    "content": "华泰证券，《新易盛（300502）：需求旺盛支撑业绩高增》，2026年10月31日 5. 国泰海通证券，《新易盛（300502）三季报点评：外部因素短期扰动，未来展望积极》，2026年11月16日 6.",
+    "event_type": "行业/市场新闻",
+    "importance_score": 59,
+    "importance_level": "一般",
+    "sentiment": "中性",
+    "impact": "需结合公司产业链位置判断间接影响",
+    "industry": "光模块",
+    "priority": "high",
+    "event_id": "2a4dc06e5419f7a55633",
+    "fetched_at": "2026-12-20T03:46:23"
+  },
+  {
     "stock_code": "300308",
     "company_name": "中际旭创",
     "event_time": "2026-12-18T18:48:29",
@@ -15,7 +33,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "3c1d5051bbaa0a44bc0d",
-    "fetched_at": "2026-12-19T03:58:01"
+    "fetched_at": "2026-12-20T03:46:25"
   },
   {
     "stock_code": "300502",
@@ -33,7 +51,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "8296c4ffc673e1285064",
-    "fetched_at": "2026-12-19T03:57:59"
+    "fetched_at": "2026-12-20T03:46:23"
   },
   {
     "stock_code": "300502",
@@ -51,7 +69,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "b5e8cffb548ee4eefb3d",
-    "fetched_at": "2026-12-19T03:57:59"
+    "fetched_at": "2026-12-20T03:46:23"
   },
   {
     "stock_code": "300308",
@@ -69,7 +87,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "f007811f5374a6ad5ac1",
-    "fetched_at": "2026-12-19T03:58:01"
+    "fetched_at": "2026-12-20T03:46:25"
   },
   {
     "stock_code": "300308",
@@ -87,7 +105,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "6f11afb94b3bf39c8eda",
-    "fetched_at": "2026-12-19T03:58:01"
+    "fetched_at": "2026-12-20T03:46:25"
   },
   {
     "stock_code": "300502",
@@ -105,7 +123,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "e09328a5e027207280c5",
-    "fetched_at": "2026-12-19T03:57:59"
+    "fetched_at": "2026-12-20T03:46:23"
   },
   {
     "stock_code": "300502",
@@ -141,7 +159,7 @@
     "industry": "光器件",
     "priority": "high",
     "event_id": "09246c35fc4583d089dc",
-    "fetched_at": "2026-12-19T03:57:59"
+    "fetched_at": "2026-12-20T03:46:24"
   },
   {
     "stock_code": "300502",
@@ -159,7 +177,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "9fbb171669a166f88f3b",
-    "fetched_at": "2026-12-19T03:57:59"
+    "fetched_at": "2026-12-20T03:46:23"
   },
   {
     "stock_code": "300502",
@@ -213,7 +231,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "f929d48f00c5443f17e5",
-    "fetched_at": "2026-12-19T03:57:59"
+    "fetched_at": "2026-12-20T03:46:23"
   },
   {
     "stock_code": "300394",
@@ -231,7 +249,7 @@
     "industry": "光器件",
     "priority": "high",
     "event_id": "1ce0145e5ecec2b1d99d",
-    "fetched_at": "2026-12-19T03:57:59"
+    "fetched_at": "2026-12-20T03:46:24"
   },
   {
     "stock_code": "300394",
@@ -10366,41 +10384,5 @@
     "priority": "high",
     "event_id": "8dd1fd82b4b73657d4aa",
     "fetched_at": "2026-09-21T03:28:48"
-  },
-  {
-    "stock_code": "300308",
-    "company_name": "中际旭创",
-    "event_time": "2026-09-21T00:00:00",
-    "source_type": "公司公告",
-    "title": "中际旭创:H股公告(翌日披露报表)",
-    "url": "https://data.eastmoney.com/notices/detail/300308/AN202609211829726615.html",
-    "content": "其他",
-    "event_type": "一般动态",
-    "importance_score": 54,
-    "importance_level": "一般",
-    "sentiment": "中性",
-    "impact": "当前未识别出明确财务影响，建议快速浏览原文",
-    "industry": "光模块",
-    "priority": "high",
-    "event_id": "9ea5cd56525a82c2e19e",
-    "fetched_at": "2026-09-24T03:18:32"
-  },
-  {
-    "stock_code": "300394",
-    "company_name": "天孚通信",
-    "event_time": "2026-09-20T09:58:28",
-    "source_type": "新闻-财联社",
-    "title": "天孚通信成立光互连科技公司",
-    "url": "http://finance.eastmoney.com/a/202609203879293589.html",
-    "content": "企查查股权穿透显示，该公司由天孚通信（300394）全资持股。",
-    "event_type": "一般动态",
-    "importance_score": 45,
-    "importance_level": "低",
-    "sentiment": "中性",
-    "impact": "当前未识别出明确财务影响，建议快速浏览原文",
-    "industry": "光器件",
-    "priority": "high",
-    "event_id": "44fbc511e33de1e06f73",
-    "fetched_at": "2026-09-23T03:28:57"
   }
 ]
