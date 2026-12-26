@@ -2,6 +2,42 @@
   {
     "stock_code": "300502",
     "company_name": "新易盛",
+    "event_time": "2026-12-25T17:26:00",
+    "source_type": "新闻-证券时报网",
+    "title": "38.56亿元主力资金今日撤离通信板块",
+    "url": "http://finance.eastmoney.com/a/202612253964399426.html",
+    "content": "300615 欣天科技 -6.37 3.73 105.20 002296 辉煌科技 -1.40 0.97 98.50 通信行业资金流出榜 代码 简称 今日涨跌幅（%） 今日换手率（%） 主力资金流量（万元） 300308 中际旭创 -4.20 2.76 -52766.48 300502",
+    "event_type": "行业/市场新闻",
+    "importance_score": 59,
+    "importance_level": "一般",
+    "sentiment": "中性",
+    "impact": "需结合公司产业链位置判断间接影响",
+    "industry": "光模块",
+    "priority": "high",
+    "event_id": "4941d576f22f8643b733",
+    "fetched_at": "2026-12-26T04:42:59"
+  },
+  {
+    "stock_code": "300502",
+    "company_name": "新易盛",
+    "event_time": "2026-12-25T16:41:00",
+    "source_type": "新闻-证券时报网",
+    "title": "12月25日15只股盘后交易额超500万元",
+    "url": "http://finance.eastmoney.com/a/202612253964365822.html",
+    "content": "电科网安 28.55 5.16 59.17 1689.44 300308 中际旭创 361.74 -4.20 3.74 1352.91 002086 东方海洋 7.06 -7.23 185.84 1312.03 688256 寒武纪 854.00 -3.92 0.95 814.03 300502",
+    "event_type": "一般动态",
+    "importance_score": 45,
+    "importance_level": "低",
+    "sentiment": "中性",
+    "impact": "当前未识别出明确财务影响，建议快速浏览原文",
+    "industry": "光模块",
+    "priority": "high",
+    "event_id": "89d9f8cedfdd2b3cd574",
+    "fetched_at": "2026-12-26T04:42:59"
+  },
+  {
+    "stock_code": "300502",
+    "company_name": "新易盛",
     "event_time": "2026-12-25T09:48:00",
     "source_type": "新闻-证券时报网",
     "title": "31股受融资客青睐，净买入超5000万元",
@@ -15,7 +51,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "4e35fb663b46adb31b17",
-    "fetched_at": "2026-12-25T04:45:47"
+    "fetched_at": "2026-12-26T04:42:59"
   },
   {
     "stock_code": "300502",
@@ -51,7 +87,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "9b790323da78b887559b",
-    "fetched_at": "2026-12-25T04:45:47"
+    "fetched_at": "2026-12-26T04:42:59"
   },
   {
     "stock_code": "300308",
@@ -69,7 +105,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "718d389894779a644655",
-    "fetched_at": "2026-12-25T04:45:50"
+    "fetched_at": "2026-12-26T04:43:00"
   },
   {
     "stock_code": "300308",
@@ -87,7 +123,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "45d55a2d200e03fc8b86",
-    "fetched_at": "2026-12-25T04:45:50"
+    "fetched_at": "2026-12-26T04:43:00"
   },
   {
     "stock_code": "300308",
@@ -105,7 +141,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "ff58b6d6462809bc2d97",
-    "fetched_at": "2026-12-25T04:45:50"
+    "fetched_at": "2026-12-26T04:43:00"
   },
   {
     "stock_code": "300502",
@@ -123,7 +159,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "4d605f93303b666fc922",
-    "fetched_at": "2026-12-25T04:45:47"
+    "fetched_at": "2026-12-26T04:42:59"
   },
   {
     "stock_code": "300394",
@@ -141,7 +177,7 @@
     "industry": "光器件",
     "priority": "high",
     "event_id": "00fefa3ff3d511782d49",
-    "fetched_at": "2026-12-25T04:45:49"
+    "fetched_at": "2026-12-26T04:43:00"
   },
   {
     "stock_code": "300308",
@@ -159,7 +195,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "ccdd079b73cfd699f0be",
-    "fetched_at": "2026-12-25T04:45:50"
+    "fetched_at": "2026-12-26T04:43:00"
   },
   {
     "stock_code": "300502",
@@ -213,7 +249,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "e6a2a9d22936cc93471a",
-    "fetched_at": "2026-12-25T04:45:47"
+    "fetched_at": "2026-12-26T04:42:59"
   },
   {
     "stock_code": "300394",
@@ -249,7 +285,7 @@
     "industry": "光器件",
     "priority": "high",
     "event_id": "a7571a21a7d85f0a709f",
-    "fetched_at": "2026-12-25T04:45:49"
+    "fetched_at": "2026-12-26T04:43:00"
   },
   {
     "stock_code": "300394",
@@ -10312,23 +10348,5 @@
     "priority": "high",
     "event_id": "ea844c641161330e3bd1",
     "fetched_at": "2026-10-01T04:20:18"
-  },
-  {
-    "stock_code": "300308",
-    "company_name": "中际旭创",
-    "event_time": "2026-09-26T12:54:13",
-    "source_type": "新闻-大众证券报",
-    "title": "中秋前夜公告：23天回购股票，耗资近50亿！300308，回购收官！",
-    "url": "http://finance.eastmoney.com/a/202609263884385292.html",
-    "content": "中际旭创（300308）9月24日晚间披露股份回购结果暨股份变动公告，截至2026年9月23日，公司本次回购股份已实施完成。",
-    "event_type": "股东与资本运作",
-    "importance_score": 74,
-    "importance_level": "重大",
-    "sentiment": "偏正面",
-    "impact": "可能影响供需结构、治理预期或每股价值",
-    "industry": "光模块",
-    "priority": "high",
-    "event_id": "10280f1d33c1a49e6994",
-    "fetched_at": "2026-09-29T04:25:03"
   }
 ]
