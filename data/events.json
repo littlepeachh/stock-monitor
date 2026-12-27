@@ -1,5 +1,41 @@
 [
   {
+    "stock_code": "300308",
+    "company_name": "中际旭创",
+    "event_time": "2026-12-27T08:33:00",
+    "source_type": "新闻-证券时报网",
+    "title": "300308，获超百家机构调研：预计NPO产品于2027年下半年开始起量",
+    "url": "http://finance.eastmoney.com/a/202612273965160432.html",
+    "content": "热门调研标的方面，中际旭创300308接受百家以上机构投资者调研，华锐精密接受70家机构调研，TCL中环、威胜信息、中航重机、百利天恒等接受40家以上机构调研。",
+    "event_type": "投资者交流",
+    "importance_score": 62,
+    "importance_level": "一般",
+    "sentiment": "中性",
+    "impact": "可用于更新经营趋势和市场预期",
+    "industry": "光模块",
+    "priority": "high",
+    "event_id": "3301a9430bd0d7695fcc",
+    "fetched_at": "2026-12-27T04:29:27"
+  },
+  {
+    "stock_code": "300308",
+    "company_name": "中际旭创",
+    "event_time": "2026-12-26T17:12:00",
+    "source_type": "新闻-华夏时报",
+    "title": "300308再次爆火！127家机构扎堆调研 股价刚创新低 较年内高点接近“腰斩再腰斩”",
+    "url": "http://finance.eastmoney.com/a/202612263965115436.html",
+    "content": "热门调研标的方面，中际旭创（300308）获127家机构调研，接受机构调研家数最多。 此外，华锐精密获70家机构调研，TCL中环、威胜信息、中航重机、百利天恒获超40家机构调研。 本周调研机构家数排名前十A股上市公司情况。",
+    "event_type": "投资者交流",
+    "importance_score": 62,
+    "importance_level": "一般",
+    "sentiment": "中性",
+    "impact": "可用于更新经营趋势和市场预期",
+    "industry": "光模块",
+    "priority": "high",
+    "event_id": "7ee85ca087c45db911eb",
+    "fetched_at": "2026-12-27T04:29:27"
+  },
+  {
     "stock_code": "300502",
     "company_name": "新易盛",
     "event_time": "2026-12-25T17:26:00",
@@ -15,7 +51,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "4941d576f22f8643b733",
-    "fetched_at": "2026-12-26T04:42:59"
+    "fetched_at": "2026-12-27T04:29:26"
   },
   {
     "stock_code": "300502",
@@ -33,7 +69,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "89d9f8cedfdd2b3cd574",
-    "fetched_at": "2026-12-26T04:42:59"
+    "fetched_at": "2026-12-27T04:29:26"
   },
   {
     "stock_code": "300502",
@@ -51,7 +87,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "4e35fb663b46adb31b17",
-    "fetched_at": "2026-12-26T04:42:59"
+    "fetched_at": "2026-12-27T04:29:26"
   },
   {
     "stock_code": "300502",
@@ -87,7 +123,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "9b790323da78b887559b",
-    "fetched_at": "2026-12-26T04:42:59"
+    "fetched_at": "2026-12-27T04:29:26"
   },
   {
     "stock_code": "300308",
@@ -123,7 +159,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "45d55a2d200e03fc8b86",
-    "fetched_at": "2026-12-26T04:43:00"
+    "fetched_at": "2026-12-27T04:29:27"
   },
   {
     "stock_code": "300308",
@@ -10312,41 +10348,5 @@
     "priority": "high",
     "event_id": "b809ed6d7c4b0f8cda01",
     "fetched_at": "2026-09-28T03:50:18"
-  },
-  {
-    "stock_code": "300308",
-    "company_name": "中际旭创",
-    "event_time": "2026-09-28T00:00:00",
-    "source_type": "公司公告",
-    "title": "中际旭创:关于控股股东部分股票解除质押的公告",
-    "url": "https://data.eastmoney.com/notices/detail/300308/AN202609281829961302.html",
-    "content": "股份质押、冻结",
-    "event_type": "股东与资本运作",
-    "importance_score": 79,
-    "importance_level": "重大",
-    "sentiment": "中性",
-    "impact": "可能影响供需结构、治理预期或每股价值",
-    "industry": "光模块",
-    "priority": "high",
-    "event_id": "0e2fc327532d02b7a1e8",
-    "fetched_at": "2026-10-01T04:20:18"
-  },
-  {
-    "stock_code": "300308",
-    "company_name": "中际旭创",
-    "event_time": "2026-09-28T00:00:00",
-    "source_type": "公司公告",
-    "title": "中际旭创:2026年半年度A股权益分派实施公告",
-    "url": "https://data.eastmoney.com/notices/detail/300308/AN202609281829961300.html",
-    "content": "分配方案实施",
-    "event_type": "一般动态",
-    "importance_score": 54,
-    "importance_level": "一般",
-    "sentiment": "中性",
-    "impact": "当前未识别出明确财务影响，建议快速浏览原文",
-    "industry": "光模块",
-    "priority": "high",
-    "event_id": "ea844c641161330e3bd1",
-    "fetched_at": "2026-10-01T04:20:18"
   }
 ]
