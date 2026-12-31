@@ -1,5 +1,59 @@
 [
   {
+    "stock_code": "300308",
+    "company_name": "中际旭创",
+    "event_time": "2026-12-30T17:06:00",
+    "source_type": "新闻-观点网",
+    "title": "中际旭创斥资约1亿元人民币购回27.21万股A股",
+    "url": "http://finance.eastmoney.com/a/202612303968090585.html",
+    "content": "中际旭创H股在香港交易所上市，证券代码为03308.HK；此次回购标的为其在深圳证券交易所上市的A股，证券代码为300308.SZ。",
+    "event_type": "股东与资本运作",
+    "importance_score": 74,
+    "importance_level": "重大",
+    "sentiment": "偏正面",
+    "impact": "可能影响供需结构、治理预期或每股价值",
+    "industry": "光模块",
+    "priority": "high",
+    "event_id": "c7a32ddea351b61afa29",
+    "fetched_at": "2026-12-31T05:07:32"
+  },
+  {
+    "stock_code": "300502",
+    "company_name": "新易盛",
+    "event_time": "2026-12-30T16:45:00",
+    "source_type": "新闻-证券时报网",
+    "title": "26.59亿元资金今日流出通信股",
+    "url": "http://finance.eastmoney.com/a/202612303968035552.html",
+    "content": "328.11 601728 中国电信 1.54 0.13 325.92 600345 长江通信 -1.62 1.51 307.71 300414 中光防雷 -3.22 1.78 246.54 通信行业资金流出榜 代码 简称 今日涨跌幅（%） 今日换手率（%） 主力资金流量（万元） 300502",
+    "event_type": "行业/市场新闻",
+    "importance_score": 59,
+    "importance_level": "一般",
+    "sentiment": "中性",
+    "impact": "需结合公司产业链位置判断间接影响",
+    "industry": "光模块",
+    "priority": "high",
+    "event_id": "d1abded16b168a37594c",
+    "fetched_at": "2026-12-31T05:07:31"
+  },
+  {
+    "stock_code": "300502",
+    "company_name": "新易盛",
+    "event_time": "2026-12-30T16:45:00",
+    "source_type": "新闻-证券时报网",
+    "title": "主力动向：12月30日特大单净流出66.63亿元",
+    "url": "http://finance.eastmoney.com/a/202612303968039615.html",
+    "content": "中国平安 56.22 1.61 1.55 非银金融 003029 吉大正元 28.56 10.02 1.47 计算机 特大单净流出资金排名 代码 简称 收盘价 （元） 涨跌幅 （%） 特大单净流入 （亿元） 行业 300308 中际旭创 368.25 -3.68 -7.91 通信 300502",
+    "event_type": "行业/市场新闻",
+    "importance_score": 59,
+    "importance_level": "一般",
+    "sentiment": "中性",
+    "impact": "需结合公司产业链位置判断间接影响",
+    "industry": "光模块",
+    "priority": "high",
+    "event_id": "b3a2ec644b513969bf4e",
+    "fetched_at": "2026-12-31T05:07:31"
+  },
+  {
     "stock_code": "300502",
     "company_name": "新易盛",
     "event_time": "2026-12-29T17:06:00",
@@ -15,7 +69,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "e98ec27640694c58813d",
-    "fetched_at": "2026-12-30T05:03:29"
+    "fetched_at": "2026-12-31T05:07:31"
   },
   {
     "stock_code": "300394",
@@ -33,7 +87,7 @@
     "industry": "光器件",
     "priority": "high",
     "event_id": "f55fd8555240fc884a37",
-    "fetched_at": "2026-12-30T05:03:30"
+    "fetched_at": "2026-12-31T05:07:31"
   },
   {
     "stock_code": "300502",
@@ -51,7 +105,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "3f97c60b820863b8bca4",
-    "fetched_at": "2026-12-30T05:03:29"
+    "fetched_at": "2026-12-31T05:07:31"
   },
   {
     "stock_code": "300502",
@@ -69,7 +123,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "68686fbc82dc7164c04b",
-    "fetched_at": "2026-12-30T05:03:29"
+    "fetched_at": "2026-12-31T05:07:31"
   },
   {
     "stock_code": "300308",
@@ -105,7 +159,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "7966967551968d84429c",
-    "fetched_at": "2026-12-30T05:03:29"
+    "fetched_at": "2026-12-31T05:07:31"
   },
   {
     "stock_code": "300394",
@@ -123,7 +177,7 @@
     "industry": "光器件",
     "priority": "high",
     "event_id": "f32db9f8eebc56625e85",
-    "fetched_at": "2026-12-30T05:03:30"
+    "fetched_at": "2026-12-31T05:07:31"
   },
   {
     "stock_code": "300308",
@@ -141,7 +195,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "fd280f5faad3c5f44713",
-    "fetched_at": "2026-12-30T05:03:31"
+    "fetched_at": "2026-12-31T05:07:32"
   },
   {
     "stock_code": "300502",
@@ -213,7 +267,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "4e489fcd8555adea0e93",
-    "fetched_at": "2026-12-30T05:03:29"
+    "fetched_at": "2026-12-31T05:07:31"
   },
   {
     "stock_code": "300394",
@@ -231,7 +285,7 @@
     "industry": "光器件",
     "priority": "high",
     "event_id": "05085d4ce2f713a99dd6",
-    "fetched_at": "2026-12-30T05:03:30"
+    "fetched_at": "2026-12-31T05:07:31"
   },
   {
     "stock_code": "300502",
