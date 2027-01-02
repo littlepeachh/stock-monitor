@@ -15,7 +15,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "e871e0f6b4be0305394a",
-    "fetched_at": "2027-01-01T05:31:22"
+    "fetched_at": "2027-01-02T04:57:20"
   },
   {
     "stock_code": "300394",
@@ -33,7 +33,7 @@
     "industry": "光器件",
     "priority": "high",
     "event_id": "a22afdd1770e8d57a91e",
-    "fetched_at": "2027-01-01T05:31:22"
+    "fetched_at": "2027-01-02T04:57:20"
   },
   {
     "stock_code": "300394",
@@ -51,7 +51,7 @@
     "industry": "光器件",
     "priority": "high",
     "event_id": "507eed802c9f6dcebf04",
-    "fetched_at": "2027-01-01T05:31:22"
+    "fetched_at": "2027-01-02T04:57:20"
   },
   {
     "stock_code": "300308",
@@ -69,7 +69,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "2d09f8fed179e7e17d6e",
-    "fetched_at": "2027-01-01T05:31:23"
+    "fetched_at": "2027-01-02T04:57:21"
   },
   {
     "stock_code": "300502",
@@ -87,7 +87,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "0645705be3e54410f573",
-    "fetched_at": "2027-01-01T05:31:22"
+    "fetched_at": "2027-01-02T04:57:20"
   },
   {
     "stock_code": "300502",
@@ -105,7 +105,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "a243e87c9d668e0861dd",
-    "fetched_at": "2027-01-01T05:31:22"
+    "fetched_at": "2027-01-02T04:57:20"
   },
   {
     "stock_code": "300502",
@@ -123,7 +123,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "c7053c243f71e24628f3",
-    "fetched_at": "2027-01-01T05:31:22"
+    "fetched_at": "2027-01-02T04:57:20"
   },
   {
     "stock_code": "300502",
@@ -141,7 +141,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "49668757edc19a67b7e2",
-    "fetched_at": "2027-01-01T05:31:22"
+    "fetched_at": "2027-01-02T04:57:20"
   },
   {
     "stock_code": "300502",
@@ -159,7 +159,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "8c7335764f00d8f85388",
-    "fetched_at": "2027-01-01T05:31:22"
+    "fetched_at": "2027-01-02T04:57:20"
   },
   {
     "stock_code": "300502",
@@ -177,7 +177,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "47292a7c43256f835b19",
-    "fetched_at": "2027-01-01T05:31:22"
+    "fetched_at": "2027-01-02T04:57:20"
   },
   {
     "stock_code": "300502",
@@ -195,7 +195,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "efd87bce02eedf3c2008",
-    "fetched_at": "2027-01-01T05:31:22"
+    "fetched_at": "2027-01-02T04:57:20"
   },
   {
     "stock_code": "300308",
@@ -213,7 +213,7 @@
     "industry": "光模块",
     "priority": "high",
     "event_id": "c7a32ddea351b61afa29",
-    "fetched_at": "2027-01-01T05:31:23"
+    "fetched_at": "2027-01-02T04:57:21"
   },
   {
     "stock_code": "300502",
@@ -10312,41 +10312,5 @@
     "priority": "high",
     "event_id": "2ba2c1aef5abf0451c54",
     "fetched_at": "2026-10-11T04:11:47"
-  },
-  {
-    "stock_code": "300502",
-    "company_name": "新易盛",
-    "event_time": "2026-10-03T19:26:47",
-    "source_type": "新闻-时代周报",
-    "title": "川渝上市公司前三季度股价图鉴：汽车白酒等待价值重估，半导体新材料成“领头羊”",
-    "url": "http://finance.eastmoney.com/a/202610033888497981.html",
-    "content": "市值方面，新易盛（300502.SZ）仍位居四川省上市公司前列，但前三季度涨幅为26.56%，未进入涨幅前十。",
-    "event_type": "一般动态",
-    "importance_score": 45,
-    "importance_level": "低",
-    "sentiment": "中性",
-    "impact": "当前未识别出明确财务影响，建议快速浏览原文",
-    "industry": "光模块",
-    "priority": "high",
-    "event_id": "8be44e1c88272c342470",
-    "fetched_at": "2026-10-06T05:02:12"
-  },
-  {
-    "stock_code": "300308",
-    "company_name": "中际旭创",
-    "event_time": "2026-10-03T08:40:43",
-    "source_type": "新闻-证券时报·e公司",
-    "title": "万亿CPO龙头收购A股公司股权有新进展！",
-    "url": "http://finance.eastmoney.com/a/202610033888457244.html",
-    "content": "日前，中际旭创（300308）宣布协议受让中石科技（300684）部分股权完成过户登记。 中际旭创9月30日晚间发布的公告显示，受让上市公司中石科技的控股股东吴晓宁、叶露和HAN WU（吴憾）持有的中石科技无限售条件流通股的事项有了新进展。",
-    "event_type": "控制权/并购重组",
-    "importance_score": 95,
-    "importance_level": "紧急",
-    "sentiment": "中性",
-    "impact": "可能改变公司资产结构、治理或估值框架",
-    "industry": "光模块",
-    "priority": "high",
-    "event_id": "9493ce8070b463d1026d",
-    "fetched_at": "2026-10-06T05:02:15"
   }
 ]
